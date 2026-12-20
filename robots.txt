@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# 公開後、実際のURLに置き換えて有効化する
+# Sitemap: https://example.com/sitemap.xml

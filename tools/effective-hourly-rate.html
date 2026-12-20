@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>副業・フリーランス実効時給／見積逆算｜じっしつ計算室</title>
+<meta name="description" content="制作だけでなく修正・連絡・事務の時間と手数料、税金の積立まで含めた時給を出します。">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="副業・フリーランス実効時給／見積逆算｜じっしつ計算室">
+<meta property="og:description" content="制作だけでなく修正・連絡・事務の時間と手数料、税金の積立まで含めた時給を出します。">
+<meta property="og:locale" content="ja_JP">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "副業・フリーランス実効時給／見積逆算", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "制作だけでなく修正・連絡・事務の時間と手数料、税金の積立まで含めた時給を出します。", "inLanguage": "ja"}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">実</span>じっしつ計算室</a>
+<nav aria-label="主要ページ"><a href="../index.html#tools">ツール一覧</a><a href="../about.html">このサイトについて</a><a href="https://note.com/katty_inst0804" rel="noopener">note</a></nav>
+</div></header>
+<main id="main">
+<p class="breadcrumb"><a href="../index.html">トップ</a> ＞ 副業・フリーランス実効時給／見積逆算</p>
+<section class="hero"><p class="eyebrow">無料・登録不要・入力データ送信なし</p><h1>副業・フリーランス実効時給／見積逆算</h1><p class="lead">制作だけでなく修正・連絡・事務の時間と手数料、税金の積立まで含めた時給を出します。</p>
+<div class="badges"><span class="badge">スマホ対応</span><span class="badge">結果をコピー可能</span><span class="badge">条件URLを共有可能</span></div></section>
+<div class="layout"><form class="panel" data-tool="hourly" novalidate><fieldset><legend>売上と費用</legend><div class="fields"><div class="field"><label for="revenue">請求額・売上（円）</label><input id="revenue" name="revenue" type="number" inputmode="decimal" min="0" step="1" value="50000"></div><div class="field"><label for="feeRate">プラットフォーム手数料率（%）</label><input id="feeRate" name="feeRate" type="number" inputmode="decimal" min="0" step="0.1" value="10"></div><div class="field"><label for="fixedFee">振込手数料など固定費（円）</label><input id="fixedFee" name="fixedFee" type="number" inputmode="decimal" min="0" step="1" value="500"></div><div class="field"><label for="expenses">外注費・素材費・交通費など（円）</label><input id="expenses" name="expenses" type="number" inputmode="decimal" min="0" step="1" value="3000"></div><div class="field"><label for="reserveRate">税金・社会保険などの積立率（%）<small>利益に対する目安。実際の税額ではありません</small></label><input id="reserveRate" name="reserveRate" type="number" inputmode="decimal" min="0" step="0.1" value="20"></div></div></fieldset>
+<fieldset><legend>かかった時間</legend><div class="fields"><div class="field"><label for="production">制作・作業時間</label><input id="production" name="production" type="number" inputmode="decimal" min="0" step="0.25" value="12"></div><div class="field"><label for="revision">修正・手直し時間</label><input id="revision" name="revision" type="number" inputmode="decimal" min="0" step="0.25" value="3"></div><div class="field"><label for="communication">連絡・打ち合わせ時間</label><input id="communication" name="communication" type="number" inputmode="decimal" min="0" step="0.25" value="2"></div><div class="field"><label for="admin">見積・請求・事務時間</label><input id="admin" name="admin" type="number" inputmode="decimal" min="0" step="0.25" value="1"></div><div class="field"><label for="targetHourly">目標の実効時給（円）</label><input id="targetHourly" name="targetHourly" type="number" inputmode="decimal" min="0" step="1" value="2500"></div></div></fieldset></form><aside class="panel result" aria-live="polite" aria-label="計算結果">
+<p class="muted" style="margin:0">計算結果</p><div class="result-main" id="result-main">—</div>
+<p class="muted" id="result-note"></p><div class="result-grid"><div class="result-item"><span>総作業時間</span><strong id="r-hours">—</strong></div><div class="result-item"><span>プラットフォーム手数料</span><strong id="r-fee">—</strong></div><div class="result-item"><span>積立前の手取り</span><strong id="r-before">—</strong></div><div class="result-item"><span>税金などの積立</span><strong id="r-reserve">—</strong></div><div class="result-item"><span>積立後の手取り</span><strong id="r-after">—</strong></div><div class="result-item"><span>積立前の実効時給</span><strong id="r-hourly-before">—</strong></div><div class="result-item"><span>目標時給に必要な請求額</span><strong id="r-required">—</strong></div><div class="result-item"><span>現在の請求額との差</span><strong id="r-gap">—</strong></div></div>
+<div class="actions"><button class="button" type="button" id="copy-result">結果をコピー</button>
+<button class="button ghost" type="button" id="share-url">入力条件のURLをコピー</button>
+<button class="button ghost" type="button" id="sample" data-values='{"revenue": 50000, "feeRate": 10, "fixedFee": 500, "expenses": 3000, "reserveRate": 20, "production": 12, "revision": 3, "communication": 2, "admin": 1, "targetHourly": 2500}'>入力例に戻す</button></div>
+<p class="small muted">共有URLには入力した数値が含まれます。公開したくない金額は共有しないでください。</p></aside></div>
+<div class="ad-slot" aria-label="広告枠"></div>
+<h2>売上だけでは、仕事の単価は分かりません</h2><p>5万円の仕事でも、制作に12時間、修正に3時間、連絡に2時間、請求などの事務に1時間かかれば合計18時間です。さらにプラットフォーム手数料、経費、税金などの積立を引くと、見かけの単価よりかなり低くなることがあります。</p>
+<h2>計算式</h2><p class="formula">実効時給 ＝（売上 − 手数料 − 経費 − 税金などの積立）÷ すべての作業時間</p>
+<p>目標時給から必要な請求額も逆算します。次回の見積では、制作時間だけでなく、修正回数、連絡、資料確認、請求事務まで先に入れておくのがポイントです。</p>
+<h2>見積に含めたい時間</h2><ul><li>要件確認、資料を読む時間</li><li>下調べ、試作、確認待ちのあとの再開時間</li><li>修正対応と再提出</li><li>チャットやメールの往復</li><li>見積書、請求書、入金確認</li></ul>
+<div class="notice">積立率は将来の納税などに備えるための任意の目安です。所得税、住民税、消費税、社会保険料の実際の額は所得や加入状況で変わります。申告や税額の判断には、税務署や税理士などの公式・専門情報を確認してください。</div>
+<h2>よくある質問</h2><details><summary>積立率は何%にすればよいですか？</summary><p>一律の正解はありません。まずは利益の20〜30%を別に確保する感覚で試算し、実際の申告結果に合わせて調整する方法があります。</p></details>
+<details><summary>会社員の副業でも使えますか？</summary><p>使えます。勤務先の就業規則、確定申告の要否、住民税の扱いは別途確認してください。</p></details>
+<details><summary>目標時給に届かない場合はどうしますか？</summary><p>請求額を上げるだけでなく、修正回数を決める、連絡をまとめる、テンプレート化するなど、時間そのものを減らす方法も比べられます。</p></details>
+<section class="notice"><h2 style="margin-top:0">詳しい考え方はnoteでも</h2><p>お金や時間の整理、固定費の見直し、AI活用など、日常の面倒を少し楽にする方法をnoteで毎日書いています。</p><a class="button" href="https://note.com/katty_inst0804" rel="noopener">noteを読む</a></section>
+<h2>あわせて使える計算ツール</h2><div class="grid"><article class="card tool-card"><h3>フリマ利益・出品価格逆算</h3><p>手数料・送料・梱包費・振込手数料まで引いて、利益と損益分岐価格を計算します。</p><a class="button secondary" href="flea-market-profit.html">計算する</a></article><article class="card tool-card"><h3>固定費見直し・年間削減額シミュレーター</h3><p>通信費・保険・サブスクなどをまとめて比べ、初期費用の回収期間まで確認できます。</p><a class="button secondary" href="fixed-cost-savings.html">計算する</a></article><article class="card tool-card"><h3>家電の電気代・買い替え回収期間計算</h3><p>消費電力と使用時間から電気代を比べ、新しい家電の購入費を何年で回収できるか計算します。</p><a class="button secondary" href="electricity-payback.html">計算する</a></article><article class="card tool-card"><h3>割引・ポイント・送料込み実質価格比較</h3><p>クーポン、ポイント還元、送料、年会費まで入れて、AとBの本当の安さを比べます。</p><a class="button secondary" href="effective-price.html">計算する</a></article></div>
+</main><footer class="footer"><div class="footer-inner">
+<div><strong>じっしつ計算室</strong><p class="muted small">見かけの金額ではなく、手元に残る金額と時間で比べる無料ツール集です。<br>入力内容はブラウザ内で計算され、サーバーへ送信されません。</p></div>
+<nav aria-label="フッター"><a href="../about.html">運営情報</a><a href="../privacy.html">プライバシーポリシー</a><a href="../terms.html">利用規約・免責事項</a><a href="https://note.com/katty_inst0804" rel="noopener">note</a><a href="https://x.com/tg_note_daily" rel="noopener">X</a></nav>
+</div></footer>
+<script src="../assets/config.js"></script>
+<script src="../assets/calc.js"></script>
+<script src="../assets/app.js"></script>
+</body></html>
